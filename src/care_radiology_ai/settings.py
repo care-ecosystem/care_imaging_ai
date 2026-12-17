@@ -6,7 +6,7 @@ from django.core.signals import setting_changed
 from django.dispatch import receiver
 from rest_framework.settings import perform_import
 
-from care_myplugin.apps import PLUGIN_NAME
+from care_radiology_ai.apps import PLUGIN_NAME
 
 env = environ.Env()
 
@@ -17,8 +17,8 @@ class PluginSettings:
     in Django settings, then falls back to environment variables, then defaults.
 
     Usage:
-        from care_myplugin.settings import plugin_settings
-        api_key = plugin_settings.MYPLUGIN_API_KEY
+        from care_radiology_ai.settings import plugin_settings
+        value = plugin_settings.SOME_SETTING
     """
 
     def __init__(
@@ -84,13 +84,9 @@ def _reload_plugin_settings(*, setting, **kwargs):
         plugin_settings.reload()
 
 
-# TODO: Add your settings keys and defaults here
 REQUIRED_SETTINGS: set[str] = set()
 
-DEFAULTS: dict[str, Any] = {
-    # "MYPLUGIN_API_KEY": "",
-    # "MYPLUGIN_API_ENDPOINT": "",
-}
+DEFAULTS: dict[str, Any] = {}
 
 plugin_settings = PluginSettings(
     plugin_name=PLUGIN_NAME,

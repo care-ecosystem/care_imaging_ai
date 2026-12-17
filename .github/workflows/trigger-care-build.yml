@@ -13,14 +13,14 @@ jobs:
         uses: peter-evans/repository-dispatch@v3
         with:
           token: ${{ secrets.CARE_REPO_DISPATCH_TOKEN }}
-          repository: care-ecosystem/care  # TODO: update to your care fork/org
-          event-type: myplugin-updated     # TODO: rename event type
-          client-payload: '{"plugin": "care_myplugin", "ref": "${{ github.ref }}", "sha": "${{ github.sha }}"}'
+          repository: care-ecosystem/care
+          event-type: radiology-ai-updated
+          client-payload: '{"plugin": "care_radiology_ai", "ref": "${{ github.ref }}", "sha": "${{ github.sha }}"}'
 
       - name: Verify dispatch sent
         run: |
           echo "Dispatch event sent to care-ecosystem/care"
-          echo "Event type: myplugin-updated"
+          echo "Event type: radiology-ai-updated"
           echo "Triggered from: ${{ github.ref }}"
           echo "Commit SHA: ${{ github.sha }}"
           echo "Check: https://github.com/care-ecosystem/care/actions"
