@@ -6,7 +6,7 @@ from django.core.signals import setting_changed
 from django.dispatch import receiver
 from rest_framework.settings import perform_import
 
-from care_radiology_ai.apps import PLUGIN_NAME
+from care_imaging_ai.apps import PLUGIN_NAME
 
 env = environ.Env()
 
@@ -17,7 +17,7 @@ class PluginSettings:
     in Django settings, then falls back to environment variables, then defaults.
 
     Usage:
-        from care_radiology_ai.settings import plugin_settings
+        from care_imaging_ai.settings import plugin_settings
         value = plugin_settings.SOME_SETTING
     """
 
