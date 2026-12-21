@@ -1,7 +1,7 @@
 [project]
-name = "care_radiology_ai"
+name = "care_imaging_ai"
 version = "0.1.0"
-description = "AI-assisted radiology plugin for CARE."
+description = "AI-assisted imaging analysis plugin for CARE."
 readme = "README.md"
 authors = [
   {name = "Pranav Rustagi", email = "pranav.rutagi@egovernments.org"}
@@ -23,8 +23,8 @@ test = [
 ]
 
 [project.urls]
-bugs = "https://github.com/care-ecosystem/care_radiology_ai/issues"
-homepage = "https://github.com/care-ecosystem/care_radiology_ai"
+bugs = "https://github.com/care-ecosystem/care_imaging_ai/issues"
+homepage = "https://github.com/care-ecosystem/care_imaging_ai"
 
 [tool.ruff]
 line-length = 120
